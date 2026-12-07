@@ -53,3 +53,8 @@ pytest
 [Uso](docs/USO.md) · [Arquitetura](docs/ARQUITETURA.md) · [Desenvolvimento](docs/DESENVOLVIMENTO.md) · [Histórico de versões](CHANGELOG.md)
 
 **Autor:** Guilherme dos Anjos Luz
+
+
+## Ferramentas de IA
+
+Projeto de Guilherme dos Anjos Luz, desenvolvido com apoio de Claude, Google Gemini e Antigravity.
