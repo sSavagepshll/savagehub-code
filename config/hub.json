@@ -1,0 +1,174 @@
+{
+  "Versao": "2.1.0",
+  "Empresa": "Empresa Exemplo",
+  "Servidor": {
+    "Nome": "Server",
+    "Usuario": "Server\\Administrator"
+  },
+  "UsuarioEstacoes": "ti",
+  "Monitor": {
+    "IntervaloSegundos": 60,
+    "RealertarACadaCiclos": 10
+  },
+  "Wallpaper": {
+    "Origem": "\\\\server\\share\\wallpaper.png",
+    "Estilo": 2,
+    "Paralelismo": 10
+  },
+  "Logs": [
+    {
+      "Nome": "Erros e avisos do Windows (System + Application)",
+      "Log": [
+        "System",
+        "Application"
+      ]
+    },
+    {
+      "Nome": "Remote Desktop (RdpCoreTS)",
+      "Log": [
+        "Microsoft-Windows-RemoteDesktopServices-RdpCoreTS/Operational"
+      ]
+    },
+    {
+      "Nome": "Segurança / Autenticação (Security - IDs críticos)",
+      "Log": [
+        "Security"
+      ],
+      "Ids": [
+        4625,
+        4648,
+        4720,
+        4722,
+        4724,
+        4728,
+        4732,
+        4740,
+        4756,
+        4697,
+        4698,
+        1102
+      ],
+      "AllLevels": true
+    },
+    {
+      "Nome": "DNS Client (Consultas e erros DNS)",
+      "Log": [
+        "Microsoft-Windows-DNS-Client/Operational"
+      ],
+      "AllLevels": true
+    }
+  ],
+  "Servicos": [
+    {
+      "Nome": "ErpDbAccess"
+    },
+    {
+      "Nome": "ErpServerMaster"
+    },
+    {
+      "Nome": "ErpServerRest"
+    },
+    {
+      "Nome": "ErpServerIntegracao"
+    },
+    {
+      "Nome": "NfeService"
+    },
+    {
+      "Nome": "NfeService_B"
+    },
+    {
+      "Nome": "ERP_APPSERVER_00"
+    },
+    {
+      "Nome": "ERP_APPSERVER_01"
+    },
+    {
+      "Nome": "ERP_APPSERVER_02"
+    },
+    {
+      "Nome": "ERP_APPSERVER_debug"
+    },
+    {
+      "Nome": "ERP_APPSERVER_job_00"
+    },
+    {
+      "Nome": "ErpServerAtualizacao",
+      "Monitorar": false
+    }
+  ],
+  "Executaveis": [
+    {
+      "Nome": "APPSERVER ERP",
+      "Caminho": "D:\\ERP\\PRD\\bin\\appserver\\appserver.exe"
+    },
+    {
+      "Nome": "SERVICO NFE",
+      "Caminho": "D:\\ERP\\NFe\\appserver.exe"
+    }
+  ],
+  "Estacoes": [
+    {
+      "Nome": "PC-005"
+    },
+    {
+      "Nome": "PC-006"
+    },
+    {
+      "Nome": "PC-008"
+    },
+    {
+      "Nome": "PC-010"
+    },
+    {
+      "Nome": "PC-011"
+    },
+    {
+      "Nome": "PC-012"
+    },
+    {
+      "Nome": "PC-014"
+    },
+    {
+      "Nome": "PC-019"
+    },
+    {
+      "Nome": "PC-026"
+    },
+    {
+      "Nome": "PC-030"
+    },
+    {
+      "Nome": "PC-033"
+    },
+    {
+      "Nome": "PC-040",
+      "Remoto": false
+    }
+  ],
+  "Alertas": {
+    "IntervaloMinutos": 1,
+    "DiscoPctAviso": 80,
+    "DiscoPctCritico": 90,
+    "CpuPct": 90,
+    "MemPct": 92,
+    "CiclosParaAlertarCpuMem": 2,
+    "AlertarEstacoesOffline": false,
+    "Notificar": true
+  },
+  "Seguranca": {
+    "Ativo": true,
+    "VerificarProcessos": true,
+    "VerificarShadowCopies": true,
+    "VerificarRede": true,
+    "VerificarRansomware": true,
+    "VerificarContas": true,
+    "VerificarAutenticacao": true,
+    "VerificarServicosAnomalos": true,
+    "VerificarDns": true,
+    "LimiteFalhasLogon": 10,
+    "LimiteRenamesRansomware": 14,
+    "PastasRansomware": [],
+    "ProcessosWhitelist": []
+  }
+}

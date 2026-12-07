@@ -1,0 +1,17 @@
+*.lnk
+!SavageHub.lnk
+*.exe
+*.log
+*.tmp
+*.cred
+Logs/
+Reports/
+data/
+bin/
+build/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.bak
+.superpowers/
